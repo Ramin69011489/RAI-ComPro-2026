@@ -6,5 +6,4 @@ int main()
     printf("Decimal: %d\n", a);
     printf("Octal: %o\n", a);
     printf("Hexadecimal: %x\n", a);
-
 }
